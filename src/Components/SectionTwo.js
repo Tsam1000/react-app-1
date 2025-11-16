@@ -8,7 +8,7 @@ const SectionTwo = () => {
 
 
     return(
-        <section className="SectionTwo">
+        <section className="SectionTwo font-bold">
             <div style={{display:"flex", justifyContent: "space-between"}}>
                 <div className="left">
                     <h1 style={{fontSize:"34px", fontWeight:"200"}}>It is a long established fact a reader be distracted</h1>
