@@ -1,0 +1,27 @@
+.Footer{
+    background: #232931;
+    color: #A1A4A8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 60px;
+}
+.Footer .FooterPage h2{
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+.Footer .FooterPage ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+}
+.Footer .FooterPage li{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.Footer.icon{
+    width: 20px;
+}

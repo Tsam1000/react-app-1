@@ -1,0 +1,58 @@
+.SectionTwo{
+    width: 100vw;
+    height: auto;
+    padding: 80px 75px;
+}
+.SectionTwo p{
+    color: #DADADA;
+    font-size: 18px;
+}
+
+.left{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.left-inner{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.right{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+}
+.right .form-box{
+    width: 100%;
+    background: #F2F2F2;
+}
+.right form{
+    padding: 12px;
+    width: 100%;
+}
+.right img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+.right button{
+    padding: 10px;
+    background: none;
+    border: 1px solid #DADADA;
+    border-radius: 4px;
+}
+.right h4{
+    font-size: 22px;
+    font-weight: 100;
+}
+.right .catty{
+    display: flex;
+    justify-content: space-between;
+}
+.right .catty span{
+    color: #DADADA;
+}

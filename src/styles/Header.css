@@ -1,0 +1,29 @@
+.Header{
+    width: 100vw;
+    height: auto;
+    /* position: absolute; */
+    position: fixed;
+    background: white;
+    z-index: 10;
+}
+.Menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:30px;
+}
+.header-btn{
+    background: #033FFF;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 4px;
+    color:white;
+    font-size: 18px;
+}
+.logo{
+    font-size: 26px;
+    font-weight: bolder;
+}
+.logo-dot{
+    color: #FBB901;
+}
